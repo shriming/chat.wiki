@@ -1,5 +1,5 @@
-# Соглашения по работе с Git (взято [отсюда](https://github.com/CSSSR/sputnik/blob/master/Git.md))
-
+# Соглашения по работе с Git
+# Взято [отсюда](https://github.com/CSSSR/sputnik/blob/master/Git.md)
 ## 1. Работа с Git
 
 ### 1.1 Разворачиваем уже имеющийся проект
