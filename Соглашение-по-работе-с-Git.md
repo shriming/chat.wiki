@@ -46,7 +46,7 @@ git rebase --continue
 
 #### 1.4.1 Создаём ветку
 
-Название веток указываем как feature/<name>, причем <name> пишем на русском языке.
+Название веток указываем как  `feature/<name>`, причем `<name>` пишем на русском языке.
 
 * `git pull --rebase origin master` - обновляем ветку `master` с ключём `--rebase`, чтобы избежать промежуточных коммитов.
 * `git checkout -b feature/<name>` - создаём ветку с `feature/<name>`, где `<name>` - название фичи.
